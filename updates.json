@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "checkedAt": "2026-12-01T02:12:32.154Z",
+  "checkedAt": "2026-12-02T10:55:53.408Z",
   "policy": "daily-review-pr",
   "sources": [
     {
@@ -67,8 +67,8 @@
       "kind": "author-hosted",
       "pinned": null,
       "incorporatedAt": null,
-      "latest": "08727f9d7dd9deca26c08428ec3644f6e5815304",
-      "upstreamUpdatedAt": "2026-11-24T23:49:17Z",
+      "latest": "be438c4d472f9db363a10284bcf562fc95ab3e0c",
+      "upstreamUpdatedAt": "2026-12-02T05:10:52Z",
       "sourceUrl": "https://github.com/AveyCole/Supermodel",
       "state": "author-hosted"
     },
@@ -100,8 +100,8 @@
       "kind": "author-hosted",
       "pinned": null,
       "incorporatedAt": null,
-      "latest": "ec10b5853e4516351f2c459454742120d1f949bc",
-      "upstreamUpdatedAt": "2026-11-28T23:01:52Z",
+      "latest": "a1e395482b04890cc8e5a25280d25d88757f8e54",
+      "upstreamUpdatedAt": "2026-12-01T23:36:13Z",
       "sourceUrl": "https://github.com/elekloader/elekloader",
       "state": "author-hosted"
     },
