@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "checkedAt": "2026-12-02T10:55:53.408Z",
+  "checkedAt": "2026-12-03T15:05:21.683Z",
   "policy": "daily-review-pr",
   "sources": [
     {
@@ -100,8 +100,8 @@
       "kind": "author-hosted",
       "pinned": null,
       "incorporatedAt": null,
-      "latest": "a1e395482b04890cc8e5a25280d25d88757f8e54",
-      "upstreamUpdatedAt": "2026-12-01T23:36:13Z",
+      "latest": "f0814f8da6e91274272ba75e3db1639cf8d564c5",
+      "upstreamUpdatedAt": "2026-12-03T01:14:28Z",
       "sourceUrl": "https://github.com/elekloader/elekloader",
       "state": "author-hosted"
     },
