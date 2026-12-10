@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "checkedAt": "2026-12-08T23:35:31.292Z",
+  "checkedAt": "2026-12-10T03:08:10.279Z",
   "policy": "daily-review-pr",
   "sources": [
     {
@@ -67,8 +67,8 @@
       "kind": "author-hosted",
       "pinned": null,
       "incorporatedAt": null,
-      "latest": "be438c4d472f9db363a10284bcf562fc95ab3e0c",
-      "upstreamUpdatedAt": "2026-12-02T05:10:52Z",
+      "latest": "6cbff20001099ac77fa9fc6490908c968707f346",
+      "upstreamUpdatedAt": "2026-12-09T23:51:12Z",
       "sourceUrl": "https://github.com/AveyCole/Supermodel",
       "state": "author-hosted"
     },
