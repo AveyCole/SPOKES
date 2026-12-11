@@ -1,5 +1,7 @@
 # SPOKES
 
+[Support on Ko-fi](https://ko-fi.com/aveycole) | [Buy Me a Coffee](https://buymeacoffee.com/aveycole)
+
 [Open the flasher](https://aveycole.github.io/SPOKES/) · [Validation and limits](VALIDATION.md)
 
 A community firmware picker and browser flasher for Elektron Model:Cycles. Choose one firmware at a time, build locally from your own official OS, then save or install.
@@ -98,3 +100,12 @@ Le hub cible Model:Cycles, sans conversion d'appareil. Le mode rapide identifie 
 Back up projects and samples before switching. [Elektron's recovery instructions](https://support.elektron.se/support/solutions/articles/43000662701-how-to-update-your-device-via-sysex-transfer): STARTUP MENU recovery uses physical MIDI IN, not USB. Integration testing does not establish hardware compatibility or project compatibility between firmwares. PPPCCC reports testing on Model:Samples running the Cycles OS, not Model:Cycles; Plaits reports emulation without hardware confirmation.
 
 Sauvegardez les projets et échantillons. La récupération STARTUP MENU utilise MIDI IN physique, pas USB. Les tests d'intégration ne prouvent pas la compatibilité matérielle ou celle des projets entre firmwares. PPPCCC rapporte des tests sur Model:Samples avec l'OS Cycles ; Plaits rapporte l'émulation sans confirmation matérielle.
+
+## Support
+<p align="center">
+  <img src="assets/cheddar-butt.jpg" width="260" alt="Gray and white cat yawning among dry oak leaves"><br>
+  <em>Cheddar Butt</em>
+</p>
+<p align="center">
+  <a href="https://ko-fi.com/aveycole">Support on Ko-fi</a> | <a href="https://buymeacoffee.com/aveycole">Buy Me a Coffee</a>
+</p>
